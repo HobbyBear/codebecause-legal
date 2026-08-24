@@ -5,7 +5,8 @@ Effective date: August 25, 2026
 
 This Developer End User License Agreement (the "Agreement") is a legal agreement between you and ChuanHong Xiong,
 trading as CodeBecause (the "Developer"), concerning the CodeBecause plugin identified by JetBrains Marketplace product
-code `PCODEBECAUSE` (the "Plugin").
+code `PCODEBECAUSE` (the "Plugin"). This Agreement is intended to govern use of the Plugin by users worldwide, regardless
+of their country or region, subject always to mandatory local law.
 
 By installing, activating a trial for, purchasing, or using the Plugin, you accept this Agreement. If you use the Plugin
 for an organization, you represent that you have authority to accept this Agreement for that organization. If you do not
@@ -163,13 +164,19 @@ other laws when obtaining or using the Plugin. You must not use or export the Pl
 
 ## 14. Governing Law and Disputes
 
-1. This Agreement is governed by the laws of the People's Republic of China, excluding conflict-of-laws rules.
+1. Subject to the mandatory-law protections below, this Agreement is governed by the laws of the People's Republic of
+   China, excluding conflict-of-laws rules.
 2. Before filing a claim, each party will make a reasonable attempt to resolve the dispute informally. A party initiating
    a dispute should send written notice describing the issue, and the parties should allow 30 days for discussion.
 3. Subject to mandatory law, disputes that cannot be resolved informally will be submitted to the courts having jurisdiction
    over the Developer's domicile in mainland China.
 4. If you are a consumer, this Section does not deprive you of mandatory protections or access to courts that cannot be
    waived under the law of your habitual residence.
+5. **Worldwide mandatory-law protection.** If a provision of this Agreement concerning governing law, jurisdiction,
+   licensing, refunds, warranties, termination, consumer rights, or liability conflicts with a law that must apply in your
+   country, state, province, or other place of habitual residence, that mandatory law will apply and the conflicting
+   provision will be limited or adjusted only to the minimum extent necessary. Nothing in this Agreement requires a
+   consumer to waive a non-waivable right or remedy available under applicable local law.
 
 ## 15. Changes to This Agreement
 
@@ -196,4 +203,3 @@ accept it.
 Developer: ChuanHong Xiong, trading as CodeBecause  
 Email: 18881934641@163.com  
 Plugin: CodeBecause (`PCODEBECAUSE`)
-
