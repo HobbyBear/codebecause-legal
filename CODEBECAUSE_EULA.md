@@ -1,6 +1,6 @@
 # CodeBecause Developer End User License Agreement
 
-Version 1.0  
+Version 1.0
 Effective date: August 25, 2026
 
 This Developer End User License Agreement (the "Agreement") is a legal agreement between you and ChuanHong Xiong,
@@ -200,6 +200,6 @@ accept it.
 
 ## 17. Developer Contact
 
-Developer: ChuanHong Xiong, trading as CodeBecause  
-Email: 18881934641@163.com  
-Plugin: CodeBecause (`PCODEBECAUSE`)
+- Developer: ChuanHong Xiong, trading as CodeBecause
+- Email: 18881934641@163.com
+- Plugin: CodeBecause (`PCODEBECAUSE`)
